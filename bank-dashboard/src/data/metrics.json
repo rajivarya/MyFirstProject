@@ -1,0 +1,51 @@
+[
+  {
+    "date": "2024-01-15",
+    "accountsOpened": 12,
+    "savingsAccounts": 7,
+    "currentAccounts": 3,
+    "salaryAccounts": 2
+  },
+  {
+    "date": "2024-01-16",
+    "accountsOpened": 15,
+    "savingsAccounts": 8,
+    "currentAccounts": 4,
+    "salaryAccounts": 3
+  },
+  {
+    "date": "2024-01-17",
+    "accountsOpened": 18,
+    "savingsAccounts": 10,
+    "currentAccounts": 5,
+    "salaryAccounts": 3
+  },
+  {
+    "date": "2024-01-18",
+    "accountsOpened": 14,
+    "savingsAccounts": 6,
+    "currentAccounts": 5,
+    "salaryAccounts": 3
+  },
+  {
+    "date": "2024-01-19",
+    "accountsOpened": 20,
+    "savingsAccounts": 11,
+    "currentAccounts": 6,
+    "salaryAccounts": 3
+  },
+  {
+    "date": "2024-01-20",
+    "accountsOpened": 16,
+    "savingsAccounts": 9,
+    "currentAccounts": 4,
+    "salaryAccounts": 3
+  },
+  {
+    "date": "2024-01-21",
+    "accountsOpened": 13,
+    "savingsAccounts": 7,
+    "currentAccounts": 4,
+    "salaryAccounts": 2
+  }
+]
